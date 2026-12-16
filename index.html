@@ -200,7 +200,7 @@ $('form').addEventListener('submit',function(e){
 
 /* ----- menu, chat and cart ----- */
 function openMenu(){
-  if(!S.chat.length)S.chat.push({r:'a',t:'Hi! Tell me what you feel like eating, your budget, or anything you don\'t eat, and I\'ll show you what\'s good today.',ids:[]});
+  if(!S.chat.length)S.chat.push({r:'a',t:'Hi! Tell me what you\'re craving (iced coffee, something sweet, a snack) or your budget, and I\'ll show you what\'s good today.',ids:[]});
   $('tabs').hidden=false;$('counter').hidden=D.ordering;
   renderChat();renderList();renderBar();show('menu');
 }
